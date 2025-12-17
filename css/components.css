@@ -1,0 +1,74 @@
+.input-field {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    font-size: 14px;
+    min-width: 300px;
+}
+
+
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.btn-primary {
+    background-color: var(--primary-blue);
+    color: white;
+    
+    &:hover {
+    background-color: var(--primary-hover);
+    }
+}
+
+
+.action-menu {
+    position: relative;
+    display: inline-block;
+}
+
+.menu-trigger {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: var(--text-main);
+    padding: 0 10px;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 100%;
+    background-color: white;
+    min-width: 160px;
+    box-shadow: var(--shadow-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    z-index: 10;
+}
+
+.dropdown-content.active {
+    display: block;
+}
+
+
+.dropdown-item {
+    padding: 10px 15px;
+    display: block;
+    color: var(--text-main);
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+
+.dropdown-item:hover { background-color: var(--bg-light); }
+.dropdown-item.danger { color: var(--danger); }
